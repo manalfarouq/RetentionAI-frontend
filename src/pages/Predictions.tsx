@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { User, Calendar, DollarSign, Briefcase, Clock, X, TrendingUp } from 'lucide-react';
-import { predictAttrition } from '../api';
 
 // Types
 interface PredictionFormData {
